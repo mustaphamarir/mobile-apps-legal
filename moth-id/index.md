@@ -1,142 +1,22 @@
 ---
 layout: default
-title: Privacy Policy
-description: Moth Identifier privacy policy
+title: Moth Identifier Privacy Policy
+description: Privacy policies and data deletion requests for Moth Identifier
 ---
 
-# Privacy Policy - Moth Identifier
+# Moth Identifier Privacy Policy
 
-**Effective date:** June 19, 2026  
-**Developer:** Mustapha Marir - solo developer based in Morocco  
-**Contact:** [marirfam@gmail.com](mailto:marirfam@gmail.com)  
-**App package:** `com.marirfam.mothid`
+Mustapha Marir, an individual developer based in the United States, publishes Moth Identifier for Android (`com.marirfam.mothid`). Choose the policy for your installed version.
 
-This document explains what Moth Identifier collects, what it does not collect, why data is processed, and which third parties are involved.
+- [Version 2.0 privacy policy]({{ '/moth-id/v2/privacy/' | relative_url }}) — effective December 6, 2026
+- [Version 1.0 privacy policy]({{ '/moth-id/v1/privacy/' | relative_url }}) — archived as published June 19, 2026
 
----
+The current developer contact and location above supersede the archived contact details. For version 1, Google Mobile Ads (AdMob) may process IP addresses, approximate location, device identifiers, ad interactions and diagnostics for advertising, measurement and fraud prevention when requesting or displaying ads. Sentry may receive crash and error reports. These services are separate from optional Firebase Analytics in version 2.
 
-## 1. What Moth Identifier does not collect
+## Request data deletion
 
-- **No account data.** The app has no sign-up or login flow.
-- **No personal profile data.** We do not ask for your name, address, phone number, age, or contacts.
-- **No precise location.** The app does not request location permission.
-- **No cloud sync of your collection.** Saved moth identifications stay on your device.
-- **No sale of personal data.** We do not sell user data.
+For either version, email [marirfam@gmail.com](mailto:marirfam@gmail.com) with “Moth Identifier deletion” in the subject. Include the app version, the type of data and, if relevant, the approximate date. We may need additional information to verify your request and locate records. Do not send passwords, payment details, complete receipts or photos.
 
----
-
-## 2. What Moth Identifier does process
-
-### a) Moth scan images
-
-When you use the scan feature:
-
-1. The image is prepared on your phone.
-2. It is sent over HTTPS to our backend proxy at `https://moth-id-worker.marirfam.workers.dev`.
-3. The proxy verifies app integrity and forwards the image to NVIDIA's hosted multimodal model API for moth identification.
-4. The identification result returns to your phone.
-
-We process this only to provide the identification result you requested.
-
-**We do not intentionally store scan images in our own database.**
-
-### b) Play Integrity attestation
-
-To reduce abuse, the app uses Google Play Integrity when sending scan requests. A Play Integrity token is sent with the scan request so the backend can verify the app installation is genuine.
-
-### c) Local collection storage
-
-If you save a result to your collection, that saved entry is stored locally on your device using an on-device database. This local data can include:
-
-- moth name
-- sighting class
-- scientific name
-- moth group
-- night context
-- confidence
-- saved image path
-- saved date
-
-This local collection is not uploaded to our servers.
-
-### d) Crash and diagnostics reporting
-
-We use Sentry to receive crash and error diagnostics so we can improve app stability. This may include:
-
-- stack traces
-- app version
-- device model
-- operating system version
-
-Sentry privacy policy: [https://sentry.io/privacy/](https://sentry.io/privacy/)
-
-### e) Advertising
-
-The app includes Google AdMob SDK components. If ads are enabled in the future, AdMob may process device-level identifiers and ad-performance signals, including the Android Advertising ID, according to Google's policies.
-
-Google Ads policy: [https://policies.google.com/technologies/ads](https://policies.google.com/technologies/ads)
-
-### f) Firebase Remote Config
-
-We use Firebase Remote Config to adjust certain app behavior remotely, such as ad settings or emergency configuration changes, without requiring a full app update.
-
-Firebase privacy information: [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
-
----
-
-## 3. Children
-
-Moth Identifier is not directed to children under 13. We do not knowingly collect personal data from children.
-
----
-
-## 4. Your choices
-
-- You can stop all app-related processing by uninstalling the app.
-- You can delete your saved local collection by clearing app data or uninstalling the app.
-- You can reset your Android Advertising ID from Android privacy settings.
-- In supported regions, you can review ad privacy choices through the app's **Privacy preferences** setting.
-
----
-
-## 5. Legal basis and service providers
-
-Depending on your region, data is processed under one or more of the following bases:
-
-- **Contractual necessity** - to return the identification result when you request a scan
-- **Legitimate interest** - to protect the service from abuse and maintain app reliability
-- **Consent** - where required for advertising personalization choices
-
-Third-party processors may include:
-
-- **Cloudflare** - request handling and backend delivery
-- **NVIDIA API / NVIDIA-hosted multimodal model endpoint** - AI-based moth identification
-- **Google Play Integrity** - app authenticity verification
-- **Google Firebase Remote Config** - runtime configuration
-- **Google AdMob** - ad serving and measurement
-- **Sentry** - crash reporting
-
----
-
-## 6. Security
-
-Data sent between the app and backend services is transmitted over HTTPS.
-
----
-
-## 7. Changes to this policy
-
-If this policy changes materially, we will update this page and revise the effective date shown at the top.
-
----
-
-## 8. Contact
-
-For privacy questions or requests, contact:
-
-- **Email:** [marirfam@gmail.com](mailto:marirfam@gmail.com)
-- **Subject line:** please include "Moth Identifier privacy"
-
----
-
-*Moth Identifier is built and supported by one developer.*
+- **Saved photos and identifications** stay on your device until removed. Delete a saved entry in Collection to remove the local copy. Manage gallery originals and Google backups separately.
+- **Support, analytics, purchase and diagnostic records** can be requested for deletion. We delete records we can identify and control when retention is no longer required. We explain any limits or provider steps, including when we cannot safely match a pseudonymous record to you.
+- **Retention** varies by record. In version 2, Workers Logs events are retained for three days and Firebase Analytics event and user data for two months, with monthly expiry processing. Aggregated reports may persist longer. Security, support and billing records may be retained as needed for abuse prevention, request handling, disputes or legal obligations. These periods vary by provider and purpose. Deletion does not cancel a Google Play subscription or automatically remove records held by Google Play.
