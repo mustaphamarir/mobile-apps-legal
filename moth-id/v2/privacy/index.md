@@ -9,7 +9,7 @@ Effective date: December 6, 2026. Published December 13, 2026.
 
 Mustapha Marir, an individual developer based in the United States, publishes Moth Identifier for Android (package `com.marirfam.mothid`). For privacy questions or support, email [marirfam@gmail.com](mailto:marirfam@gmail.com). This policy covers V2. The separate [V1 privacy policy](https://mustaphamarir.github.io/mobile-apps-legal/moth-id/v1/privacy/) covers the earlier Flutter app.
 
-The planned Google Play distribution for V2 excludes the European Economic Area (including the European Union) and the United Kingdom. Store availability changes take effect through Google Play and may not prevent access by existing users.
+Moth Identifier targets all countries and regions available in Google Play Console. Availability of the app, AI identification and subscriptions can vary by location and service provider.
 
 ## Age eligibility and local preferences
 
